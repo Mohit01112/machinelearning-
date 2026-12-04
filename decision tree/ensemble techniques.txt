@@ -1,0 +1,76 @@
+Ensemble techniques :
+
+
+-it is an ml technnique which combines multiple algorithm to improve the model performance
+1) bagging (if high variance (overfit))
+2) boosting (if high bais  (underfit))
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+1) BAGGING :
+-  it uses mutiple decision tree to improve the model accuracy
+-  all the decision trees learns the patterns parallaly
+-  tree are independent in the bagging techniques
+-  it readuces variance(bcz it is used for the overfitting condition where the variance is high)
+-  internally it uses bootstrap samplaing techniques to assign the random samples for all the decision trees
+
+
+when to use bagging?
+- when the decision tree becomes overfit 
+- for non linear data 
+- for mixed columns types (numerical and categorical  columns)
+- for small to medium size dataset
+
+When not to use bagging?
+- when the data is more complex
+- for the large dataset
+
+we use RANDOM FOREST in Bagging techniques....
+
+
+What is random forest?
+-it is the supervised machine learning algorithm which comes under bagging ensemble techniques and used for both regression and classification scenario
+-it is the combination of multiple decision trees
+- bydefault it uses 100 decision trees
+
+WORKING OF RANDOM FORESTS:-
+1. it uses n_estimators parameters to decide how many trees it should create and by defalut it is 100
+2.with the help of max_samples and bootstrap paramters it assigns the random samples to all the decision trees 
+3.trains all the decision tree parallely
+4.during prediction random forest classifier  it combines all the decision tree results and based on majority it predicts the final answer
+5.during prediction random forest regression it combines all the decision tree results and takes the average of all the trees as the final answer
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+2)BOOSTING:
+BAGGING :
+-  it uses mutiple decision tree to improve the model accuracy
+-  all the decision trees learns the patterns sequencally
+-  tree are dependent in the on the previous trees in the boosting techniques
+-  it reduces bais(bcz it is used for the underfitting condition where the bais is high)
+-  internally it uses the bootstrap as false where the all the data  is used to train the models
+
+when to use bagging?
+- when the decision tree becomes underfit 
+- for non linear data 
+- for mixed columns types (numerical and categorical  columns)
+- for comples data
+
+When not to use bagging?
+- when the data is more complex
+- for the large dataset
+
+
+we use XGBOOST,ADABOOST,CATBOOST, in Bagging techniques....
+
+What is XGBOOST?
+-it is the supervised machine learning algorithm which comes under boosting ensemble techniques and used for both regression and classification scenario
+in the boosting techniques trees are week learners
+-it is the combination of multiple algorithms ,it uses gradientdecent and regularization techniques 
+- bydefault it uses 100 decision trees  
+
+
+WORKING OF XGBOOST:-
+1. it uses n_estimators parameters to decide how many trees it should create and by defalut it is 100
+2.with the help of max_samples and bootstrap paramters it assigns the random samples to all the decision trees 
+3.trains all the decision tree parallely
+4.during prediction random forest classifier  it combines all the decision tree results and based on majority it predicts the final answer
+5.during prediction random forest regression it combines all the decision tree results and takes the average of all the trees as the final answer
