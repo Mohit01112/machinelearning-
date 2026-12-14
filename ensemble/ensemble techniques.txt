@@ -6,7 +6,7 @@ Ensemble techniques :
 2) boosting (if high bais  (underfit))
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
-1) BAGGING :
+1) BAGGING :    
 -  it uses mutiple decision tree to improve the model accuracy
 -  all the decision trees learns the patterns parallaly
 -  tree are independent in the bagging techniques
