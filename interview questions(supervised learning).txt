@@ -1,0 +1,21 @@
+1. explain reinforcement learning
+2.differnece between linear and logistic regression
+3.how to handle non linearity
+4.exaplin slope and intercept
+5.what is weights
+6.explain high variance  
+7.what is multi-colinearitty
+8.differnce between MSE & MAE
+9.what is regularization
+10. what is genralization ?
+11. differnce btw standardization and normaliztion
+12. differnce between label encoder and onehot encoder
+13. explain COSt function
+14. what is gradient descent& why it is used?
+15. differnce between paramters and hyper parameters
+16. what is decision tree nad where it is used?
+17. differnce between bagging and boosting
+18. which algorithm can handle sentiment anlysis with less samples(SVC)
+19. which algorithm handles complexity?
+20. explain bais variance tradeoff(how to balance variance and bais)
+21. 
